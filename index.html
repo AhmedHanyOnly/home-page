@@ -19,64 +19,53 @@
   </head>
 
   <body>
+ 
     <div class="home-page">
       <div class="container">
         <!-- header -->
-        <div class="d-flex justify-content-between align-items-center mb-4">
-          <div class="d-flex align-items-center gap-3">
-            <div class="avatar-circle">
+        <div class="header">
+          <div class="left">
+            <div class="avatar">
               <img
                 src="https://belge.alrafidainschools.com/studentphoto/876559.png"
                 alt="سعد الدرويش"
               />
             </div>
             <div>
-              <h1 class="h4 mb-0">سعد الدرويش</h1>
-              <p class="muted mb-0 small">876559 - طالب متخرج</p>
+              <h1>سعد الدرويش</h1>
+              <p>876559 - طالب متخرج</p>
             </div>
           </div>
 
-          <div class="d-flex align-items-center gap-2">
-            <button
-              id="logoutBtn"
-              class="btn btn-outline-danger desktop-only d-inline-flex align-items-center"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="16"
-                height="16"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                class="me-2"
-              >
-                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
-                <polyline points="16 17 21 12 16 7"></polyline>
-                <line x1="21" x2="9" y1="12" y2="12"></line>
-              </svg>
-              تسجيل الخروج
+          <div class="right">
+            <button id="logoutBtn" class="logout desktop-only">
+              <i class="fa-solid fa-right-from-bracket"></i> تسجيل الخروج
             </button>
 
-            <button id="menuToggle" class="btn btn-light mobile-only">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="18"
-                height="18"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-              >
-                <line x1="4" x2="20" y1="12" y2="12"></line>
-                <line x1="4" x2="20" y1="6" y2="6"></line>
-                <line x1="4" x2="20" y1="18" y2="18"></line>
-              </svg>
+            <button id="menuToggle" class="mobile-only">
+              <i class="fa-solid fa-bars text-white"></i>
             </button>
           </div>
         </div>
 
+        <!-- ====== Mobile Menu ====== -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+          <nav>
+            <button class="active">
+              <i class="fa-solid fa-chart-column"></i> لوحة المعلومات
+            </button>
+            <button><i class="fa-solid fa-book"></i> السجل الأكاديمي</button>
+            <button><i class="fa-solid fa-user"></i> الملف الشخصي</button>
+            <button><i class="fa-solid fa-file"></i> الوثائق</button>
+            <button class="logout">
+              <i class="fa-solid fa-right-from-bracket"></i> تسجيل الخروج
+            </button>
+          </nav>
+        </div>
+
         <!-- nav pills -->
         <div
-          class="mb-4 panel d-flex gap-2 flex-wrap align-items-center overflow-auto"
+          class="mb-4 panel d-flex gap-2 flex-wrap align-items-center overflow-auto d-none d-md-block"
           id="tabs"
         >
           <div class="nav-pill active" data-target="dashboard">
@@ -799,6 +788,26 @@
         </div>
       </div>
     </div>
+    <script>
+      const toggle = document.getElementById("menuToggle");
+      const menu = document.getElementById("mobileMenu");
+
+      toggle.addEventListener("click", () => {
+        const icon = toggle.querySelector("i");
+        const isVisible = menu.classList.contains("show");
+
+        if (isVisible) {
+          menu.classList.remove("show");
+          setTimeout(() => (menu.style.display = "none"), 300);
+        } else {
+          menu.style.display = "block";
+          setTimeout(() => menu.classList.add("show"), 10);
+        }
+
+        icon.classList.toggle("fa-bars");
+        icon.classList.toggle("fa-xmark");
+      });
+    </script>
 
     <script>
       const pills = document.querySelectorAll("#tabs .nav-pill");
@@ -812,8 +821,15 @@
           pill.classList.remove("faded");
 
           const target = pill.getAttribute("data-target");
-          contents.forEach((c) => c.classList.remove("active"));
-          document.getElementById(target).classList.add("active");
+          contents.forEach((c) => {
+            c.classList.remove("active");
+            // لضمان الأنميشن
+            c.style.display = "none";
+          });
+
+          const activeContent = document.getElementById(target);
+          activeContent.style.display = "block";
+          setTimeout(() => activeContent.classList.add("active"), 10);
         });
       });
     </script>
@@ -821,10 +837,10 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
       AOS.init({
-        duration: 1000, 
-        easing: "ease-in-out", 
-        once: true, 
-        mirror: false, 
+        duration: 1000,
+        easing: "ease-in-out",
+        once: true,
+        mirror: false,
       });
     </script>
     <!-- Main JS Bootstrap File -->
