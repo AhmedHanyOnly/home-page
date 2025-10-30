@@ -1,0 +1,837 @@
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مدرسة الأندلس الدولية</title>
+    <!-- Main Css Normalize File -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- Main Css Bootstrap RTL File -->
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css" />
+    <!-- Main Css FontAwesome File -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Main Css File -->
+    <link rel="stylesheet" href="css/main.css" />
+    <!-- Main Css Fonts File -->
+    <link rel="stylesheet" href="fonts/stylesheet.css" />
+    <!-- AOS JS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="home-page">
+      <div class="container">
+        <!-- header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar-circle">
+              <img
+                src="https://belge.alrafidainschools.com/studentphoto/876559.png"
+                alt="سعد الدرويش"
+              />
+            </div>
+            <div>
+              <h1 class="h4 mb-0">سعد الدرويش</h1>
+              <p class="muted mb-0 small">876559 - طالب متخرج</p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center gap-2">
+            <button
+              id="logoutBtn"
+              class="btn btn-outline-danger desktop-only d-inline-flex align-items-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                class="me-2"
+              >
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                <polyline points="16 17 21 12 16 7"></polyline>
+                <line x1="21" x2="9" y1="12" y2="12"></line>
+              </svg>
+              تسجيل الخروج
+            </button>
+
+            <button id="menuToggle" class="btn btn-light mobile-only">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <line x1="4" x2="20" y1="12" y2="12"></line>
+                <line x1="4" x2="20" y1="6" y2="6"></line>
+                <line x1="4" x2="20" y1="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- nav pills -->
+        <div
+          class="mb-4 panel d-flex gap-2 flex-wrap align-items-center overflow-auto"
+          id="tabs"
+        >
+          <div class="nav-pill active" data-target="dashboard">
+            <svg
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              class="me-1"
+            >
+              <line x1="18" x2="18" y1="20" y2="10"></line>
+              <line x1="12" x2="12" y1="20" y2="4"></line>
+              <line x1="6" x2="6" y1="20" y2="14"></line>
+            </svg>
+            لوحة المعلومات
+          </div>
+          <div class="nav-pill faded" data-target="record">
+            <svg
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              class="me-1"
+            >
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path
+                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+              ></path>
+            </svg>
+            السجل الأكاديمي
+          </div>
+          <div class="nav-pill faded" data-target="profile">
+            <svg
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              class="me-1"
+            >
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            الملف الشخصي
+          </div>
+          <div class="nav-pill faded" data-target="docs">
+            <svg
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              class="me-1"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" x2="12" y1="15" y2="3"></line>
+            </svg>
+            الوثائق
+          </div>
+        </div>
+
+        <div id="dashboard" class="tab-content active" data-aos="fade-up">
+          <div class="">
+            <div class="row g-4">
+              <!-- left big column -->
+              <div class="col-12 col-lg-8">
+                <div
+                  class="mb-3 panel"
+                  style="
+                    background: linear-gradient(
+                      90deg,
+                      var(--accent-green-start),
+                      var(--accent-blue-end)
+                    );
+                  "
+                >
+                  <h3 class="mb-2">تهانينا على تخرجك، سعد!</h3>
+                  <p class="mb-0">نتمنى لك كل التوفيق في مستقبلك المشرق.</p>
+                </div>
+
+                <!-- stats -->
+                <div class="row g-3 mb-3">
+                  <div class="col-12 col-md-4">
+                    <div class="stat-card panel text-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="text-success mb-2"
+                      >
+                        <polyline
+                          points="22 7 13.5 15.5 8.5 10.5 2 17"
+                        ></polyline>
+                        <polyline points="16 7 22 7 22 13"></polyline>
+                      </svg>
+                      <div class="muted small">المعدل النهائي</div>
+                      <div class="h4 mb-0">94.24</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4">
+                    <div class="stat-card panel text-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="text-success mb-2"
+                      >
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                      </svg>
+                      <div class="muted small">الحالة الأكاديمية</div>
+                      <div class="h5 mb-0">متخرج</div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4">
+                    <div class="stat-card panel text-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="text-warning mb-2"
+                      >
+                        <circle cx="12" cy="8" r="6"></circle>
+                        <path
+                          d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"
+                        ></path>
+                      </svg>
+                      <div class="muted small">التقدير النهائي</div>
+                      <div class="h5 text-success mb-0">ممتاز</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- study plan -->
+                <div class="panel mb-3">
+                  <h4 class="mb-3">الخطة الدراسية</h4>
+                  <div class="progress-track mb-2"><div class="bar"></div></div>
+                  <p class="text-center text-success fw-semibold mb-0">
+                    لقد أكملت دراستك بنجاح!
+                  </p>
+                </div>
+
+                <!-- daily schedule -->
+                <div class="panel mb-3">
+                  <h4 class="mb-3">جدول اليوم الدراسي</h4>
+                  <div class="faded mb-2">
+                    <div class="d-flex align-items-start gap-2 mb-2">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="text-primary mr-3"
+                      >
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                      </svg>
+                      <div>
+                        <div class="fw-semibold">الرياضيات</div>
+                        <div class="small muted">08:00 - 09:30 | قاعة 101</div>
+                      </div>
+                    </div>
+                    <div class="d-flex align-items-start gap-2">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="text-success mr-3"
+                      >
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                      </svg>
+                      <div>
+                        <div class="fw-semibold">اللغة التركية</div>
+                        <div class="small muted">10:00 - 11:30 | قاعة 203</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="alert alert-warning text-warning mt-3 mb-0"
+                    role="alert"
+                    style="background: rgba(245, 158, 11, 0.12); border: 0"
+                  >
+                    هذا الجدول مخصص للطلاب الفعالين حالياً. بما أنك طالب متخرج،
+                    لا يتوجب عليك اتخاذ أي إجراء.
+                  </div>
+                </div>
+
+                <!-- subjects -->
+                <div class="panel mb-3">
+                  <h4 class="mb-3">المواد الدراسية</h4>
+                  <div class="row g-2">
+                    <div class="col-6 col-md-3">
+                      <div class="panel faded text-center small">
+                        القرآن الكريم / Kuran-ı Kerim
+                      </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                      <div class="panel faded text-center small">
+                        اللغة العربية / Arapça
+                      </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                      <div class="panel faded text-center small">
+                        اللغة التركية / Türkçe
+                      </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                      <div class="panel faded text-center small">
+                        اللغة الإنجليزية / İngilizce
+                      </div>
+                    </div>
+                  </div>
+                  <p class="muted small text-center mt-3 mb-0">
+                    هذه المواد تمثل خطتك الدراسية السابقة.
+                  </p>
+                </div>
+              </div>
+
+              <!-- right column -->
+              <div class="col-12 col-lg-4">
+                <div class="panel mb-3">
+                  <h5 class="mb-3">صندوق الوارد</h5>
+                  <div class="d-flex gap-2 mb-3">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="text-success mr-3 mt-1 flex-shrink-0"
+                    >
+                      <path
+                        d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"
+                      ></path>
+                      <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+                    </svg>
+                    <div>
+                      <div class="fw-semibold">تهانينا!</div>
+                      <div class="small muted">
+                        تم إصدار شهادة تخرجك الرسمية.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="text-primary mr-3 mt-1 flex-shrink-0"
+                    >
+                      <path
+                        d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"
+                      ></path>
+                      <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+                    </svg>
+                    <div>
+                      <div class="fw-semibold">دعوة للانضمام</div>
+                      <div class="small muted">
+                        انضم إلى شبكة خريجي مدرسة الأندلس.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel mb-3">
+                  <h5 class="mb-3">الفعاليات القادمة</h5>
+                  <div class="faded d-flex gap-2 align-items-center mb-2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#89494f"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="w-5 h-5 text-red-400 mr-3"
+                    >
+                      <rect
+                        width="18"
+                        height="18"
+                        x="3"
+                        y="4"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line x1="16" x2="16" y1="2" y2="6"></line>
+                      <line x1="8" x2="8" y1="2" y2="6"></line>
+                      <line x1="3" x2="21" y1="10" y2="10"></line>
+                    </svg>
+                    <div>
+                      <div class="fw-semibold">اليوم الرياضي</div>
+                      <div class="small muted">25 سبتمبر 2025</div>
+                    </div>
+                  </div>
+                  <p class="muted small text-center mb-0 mt-2">
+                    هذه الفعاليات مخصصة للطلاب الحاليين.
+                  </p>
+                </div>
+
+                <div class="panel mb-3">
+                  <h5 class="mb-3">روابط الخريجين</h5>
+                  <div class="d-grid gap-2">
+                    <a href="#" class="text-info small text-decoration-none"
+                      >طلب نسخة من الشهادة</a
+                    >
+                    <a href="#" class="text-info small text-decoration-none"
+                      >بوابة الخريجين</a
+                    >
+                    <a href="#" class="text-info small text-decoration-none"
+                      >خدمات التوظيف</a
+                    >
+                  </div>
+                </div>
+
+                <div class="panel text-center">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#c7b9ff"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    style="height: 61px; width: 100%"
+                    class="mb-3"
+                  >
+                    <rect
+                      width="20"
+                      height="14"
+                      x="2"
+                      y="7"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                  <h6 class="mb-1">شبكة الخريجين</h6>
+                  <p class="muted small mb-3">
+                    تواصل مع زملائك السابقين واستكشف الفرص المهنية.
+                  </p>
+                  <button class="card-action-btn">انضم الآن</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="record" class="tab-content" data-aos="fade-up">
+          <div class="card-custom">
+            <div class="buttons-group">
+              <div class="grades-buttons">
+                <button class="active">الصف 12</button>
+                <button>الصف 11</button>
+                <button>الصف 10</button>
+                <button>الصف 9</button>
+              </div>
+              <div class="action-buttons">
+                <button class="print-current">
+                  طباعة الصف الحالي
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="w-4 h-4 mr-2"
+                  >
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" x2="12" y1="15" y2="3"></line>
+                  </svg>
+                </button>
+                <button class="print-all">
+                  طباعة كل السنوات
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="w-4 h-4 mr-2"
+                  >
+                    <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                    <path
+                      d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+                    ></path>
+                    <rect width="12" height="8" x="6" y="14"></rect>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="profile" class="tab-content" data-aos="fade-up">
+          <div class="card-custom">
+            <h3 class="mb-4 fw-bold">المعلومات الشخصية</h3>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <!-- الاسم الكامل -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-primary"
+                  >
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  <div>
+                    <p class="info-label">الاسم الكامل</p>
+                    <p class="info-value">سعد الدرويش</p>
+                    <p class="info-value-light">SAAD ALDARWISH</p>
+                  </div>
+                </div>
+                <!-- تاريخ الولادة -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-success"
+                  >
+                    <rect
+                      width="18"
+                      height="18"
+                      x="3"
+                      y="4"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="16" x2="16" y1="2" y2="6"></line>
+                    <line x1="8" x2="8" y1="2" y2="6"></line>
+                    <line x1="3" x2="21" y1="10" y2="10"></line>
+                  </svg>
+                  <div>
+                    <p class="info-label">تاريخ الولادة</p>
+                    <p class="info-value">1986-01-01</p>
+                  </div>
+                </div>
+                <!-- مكان الولادة -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-danger"
+                  >
+                    <path
+                      d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <div>
+                    <p class="info-label">مكان الولادة</p>
+                    <p class="info-value">EDLIB</p>
+                  </div>
+                </div>
+                <!-- رقم الجواز/الهوية -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-warning"
+                  >
+                    <path
+                      d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" x2="8" y1="13" y2="13"></line>
+                    <line x1="16" x2="8" y1="17" y2="17"></line>
+                    <line x1="10" x2="8" y1="9" y2="9"></line>
+                  </svg>
+                  <div>
+                    <p class="info-label">رقم الجواز/الهوية</p>
+                    <p class="info-value">99765563202</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <!-- اسم الأب -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-purple"
+                  >
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  <div>
+                    <p class="info-label">اسم الأب</p>
+                    <p class="info-value">AHMAD</p>
+                  </div>
+                </div>
+                <!-- اسم الأم -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-pink"
+                  >
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  <div>
+                    <p class="info-label">اسم الأم</p>
+                    <p class="info-value">KHALDIYA</p>
+                  </div>
+                </div>
+                <!-- الجنسية -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-orange"
+                  >
+                    <path
+                      d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <div>
+                    <p class="info-label">الجنسية</p>
+                    <p class="info-value">SURIYE</p>
+                  </div>
+                </div>
+                <!-- آخر صف دراسي -->
+                <div class="info-row mb-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="info-icon text-cyan"
+                  >
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                  <div>
+                    <p class="info-label">آخر صف دراسي</p>
+                    <p class="info-value">الصف 12 - B</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="docs" class="tab-content" data-aos="fade-up">
+          <div class="box-docs">
+            <h3>الوثائق والشهادات</h3>
+            <div class="grid-docs">
+              <div class="card green-card">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="w-16 h-16 text-green-400 mx-auto mb-4 icon"
+                >
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <h4>شهادة التخرج</h4>
+                <p>شهادة التخرج الرسمية من مدرسة الأندلس الدولية</p>
+                <button>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" x2="12" y1="15" y2="3" />
+                  </svg>
+                  عرض الشهادة
+                </button>
+              </div>
+              <div class="card blue-card">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="w-16 h-16 text-blue-400 mx-auto mb-4 icon"
+                >
+                  <path
+                    d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"
+                  ></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" x2="8" y1="13" y2="13"></line>
+                  <line x1="16" x2="8" y1="17" y2="17"></line>
+                  <line x1="10" x2="8" y1="9" y2="9"></line>
+                </svg>
+                <h4>كشف الدرجات</h4>
+                <p>كشف درجات مفصل لجميع السنوات الدراسية</p>
+                <button>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" x2="12" y1="15" y2="3" />
+                  </svg>
+                  عرض كشف الدرجات
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const pills = document.querySelectorAll("#tabs .nav-pill");
+      const contents = document.querySelectorAll(".tab-content");
+
+      pills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          pills.forEach((p) => p.classList.remove("active"));
+          pills.forEach((p) => p.classList.add("faded"));
+          pill.classList.add("active");
+          pill.classList.remove("faded");
+
+          const target = pill.getAttribute("data-target");
+          contents.forEach((c) => c.classList.remove("active"));
+          document.getElementById(target).classList.add("active");
+        });
+      });
+    </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000, 
+        easing: "ease-in-out", 
+        once: true, 
+        mirror: false, 
+      });
+    </script>
+    <!-- Main JS Bootstrap File -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- Main JS FontAwesome File -->
+    <script src="js/all.min.js"></script>
+    <!-- Main JS File -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
