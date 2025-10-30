@@ -19,7 +19,6 @@
   </head>
 
   <body>
- 
     <div class="home-page">
       <div class="container">
         <!-- header -->
@@ -50,13 +49,19 @@
 
         <!-- ====== Mobile Menu ====== -->
         <div id="mobileMenu" class="mobile-menu hidden">
-          <nav>
-            <button class="active">
+          <nav id="tabs">
+            <button class="nav-pill active" data-target="dashboard">
               <i class="fa-solid fa-chart-column"></i> لوحة المعلومات
             </button>
-            <button><i class="fa-solid fa-book"></i> السجل الأكاديمي</button>
-            <button><i class="fa-solid fa-user"></i> الملف الشخصي</button>
-            <button><i class="fa-solid fa-file"></i> الوثائق</button>
+            <button class="nav-pill faded" data-target="record">
+              <i class="fa-solid fa-book"></i> السجل الأكاديمي
+            </button>
+            <button class="nav-pill faded" data-target="profile">
+              <i class="fa-solid fa-user"></i> الملف الشخصي
+            </button>
+            <button class="nav-pill faded" data-target="docs">
+              <i class="fa-solid fa-file"></i> الوثائق
+            </button>
             <button class="logout">
               <i class="fa-solid fa-right-from-bracket"></i> تسجيل الخروج
             </button>
